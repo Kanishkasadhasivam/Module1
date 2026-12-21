@@ -19,8 +19,9 @@ To write a Python program to check whether the given number is **even** or **odd
         print("ODD")
 
 ## Output
-8
-EVEN
+
+    8
+    EVEN
 
 
 ## Result
